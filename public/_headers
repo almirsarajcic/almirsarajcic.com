@@ -1,2 +1,10 @@
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://almirsarajcic.com/:splat/>; rel="canonical"
+
+/index.md
+  ! Link
+  Link: <https://almirsarajcic.com/>; rel="canonical"
